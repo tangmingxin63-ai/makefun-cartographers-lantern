@@ -17,3 +17,7 @@ one lantern, and a map that only exists where you have walked.
 
 Run locally: `node serve.ts`, then open http://localhost:8080
 Hand in: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`
+
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/tangmingxin63-ai/makefun-cartographers-lantern/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/tangmingxin63-ai/makefun-cartographers-lantern/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
